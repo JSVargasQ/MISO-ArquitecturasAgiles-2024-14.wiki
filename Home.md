@@ -15,9 +15,10 @@
 
 [Historias de arquitectura](Listado-Historias-De-Arquitectura)
 
-
 ## Cuaderno de Trabajo 1
 [Cuaderno de trabajo 1](https://docs.google.com/presentation/d/1H-OTRCz1kNgGvaeeNtxPFxAQteIUUMv2IRqjwh0eSxo/edit?usp=drive_link)
 
+## Visión de arquitectura
 
+[Visión de arquitectura](https://docs.google.com/presentation/d/1zmbUz43lgYgjx6rTh1edPoVNRvKB9d_vi8ZMo_W0DAM/edit?usp=drive_link)
 
