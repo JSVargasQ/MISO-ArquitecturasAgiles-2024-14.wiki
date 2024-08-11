@@ -16,7 +16,8 @@
 [Historias de arquitectura](Listado-Historias-De-Arquitectura)
 
 
-
+## Cuaderno de Trabajo 1
+[Cuaderno de trabajo 1](https://docs.google.com/presentation/d/1H-OTRCz1kNgGvaeeNtxPFxAQteIUUMv2IRqjwh0eSxo/edit?usp=drive_link)
 
 
 
