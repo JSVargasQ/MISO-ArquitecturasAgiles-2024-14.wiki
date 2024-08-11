@@ -1,1 +1,12 @@
-Welcome to the MISO-ArquitecturasAgiles-2024-14 wiki!
+# MISW4202 Arquitecturas Ágiles De Software
+
+## Integrantes
+
+
+| Nombre                          | Correo      |
+|----------------------------------|-------------|
+| Héctor Oswaldo Franco Másmela | h.franco@uniandes.edu.co|
+| Manuel Felipe Bejarano Baquero | mf.bejaranob1@uniandes.edu.co|
+| Juan Sebastian Vargas Quintero| js.vargasq1@uniandes.edu.co|
+| Publio Diaz Páez | p.diazp@uniandes.edu.co| 
+
