@@ -10,6 +10,14 @@
 | Juan Sebastian Vargas Quintero| js.vargasq1@uniandes.edu.co|
 | Publio Diaz Páez | p.diazp@uniandes.edu.co| 
 
+## Tutores
+
+| Nombre                          | Correo      |
+|----------------------------------|-------------|
+| Erick Coral | ej.coral@uniandes.edu.co|
+| Juan Sebastian Navarro Orjuela | js.navarro87@uniandes.edu.co|
+
+
 
 ## Listado de historias de arquitectura
 
