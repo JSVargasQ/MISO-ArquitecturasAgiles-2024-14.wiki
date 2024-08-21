@@ -26,6 +26,9 @@
 ## Cuaderno de Trabajo 1
 [Cuaderno de trabajo 1](https://docs.google.com/presentation/d/1H-OTRCz1kNgGvaeeNtxPFxAQteIUUMv2IRqjwh0eSxo/edit?usp=drive_link)
 
+## Cuaderno de Trabajo 2
+[Cuaderno de trabajo 2](https://coursera-assessments.s3.amazonaws.com/assessments/1723941026397/410b2bff-6d81-4bf6-bf64-eb18d0d3724d/Entrega-2.pdf)
+
 ## Visión de arquitectura
 
 [Visión de arquitectura](https://docs.google.com/presentation/d/1zmbUz43lgYgjx6rTh1edPoVNRvKB9d_vi8ZMo_W0DAM/edit?usp=drive_link)
